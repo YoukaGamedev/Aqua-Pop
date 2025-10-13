@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 51b0aa25ddf74ef4682f75a8313d7e7c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Animation/breakIce.anim
+  uploadId: 651856

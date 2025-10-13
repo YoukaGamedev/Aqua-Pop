@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 2aa4c4d90e099f9469274ba4b19fd564
+timeCreated: 1521613769
+licenseType: Store
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Scripts/MKUtils/Social/FBholder.cs
+  uploadId: 651856

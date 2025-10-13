@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b7a2fa5f0a1491d4ba95df4fd406e1c8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Prefabs/GridObjects/MainObjects/Blocker/BubbleIce.prefab
+  uploadId: 651856

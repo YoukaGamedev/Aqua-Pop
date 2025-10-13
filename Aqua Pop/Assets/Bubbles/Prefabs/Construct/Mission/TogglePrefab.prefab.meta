@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 870a0fad41a0f864b9780486cd1920bb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Prefabs/Construct/Mission/TogglePrefab.prefab
+  uploadId: 651856

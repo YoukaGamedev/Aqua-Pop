@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 66cc5efe127a10f41a634402bbd26854
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 500
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Scripts/GUI/StartMap/RotateAvatar.cs
+  uploadId: 651856

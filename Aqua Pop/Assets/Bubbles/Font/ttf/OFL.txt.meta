@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e1ad54bf6d3207d4ba66844654df48e2
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Font/ttf/OFL.txt
+  uploadId: 651856

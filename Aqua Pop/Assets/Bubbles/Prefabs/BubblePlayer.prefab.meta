@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ba4061a7b7e5504409f2f8760c485be7
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Prefabs/BubblePlayer.prefab
+  uploadId: 651856

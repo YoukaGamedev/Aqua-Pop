@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6c2b503a66569444f97de6fd8a1c2a0d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 12800000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Font/bitmap/Arista_SEFont_90_green/Arista_se_rep_90_green.fontsettings
+  uploadId: 651856

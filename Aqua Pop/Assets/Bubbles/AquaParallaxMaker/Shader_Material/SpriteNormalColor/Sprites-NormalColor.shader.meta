@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 2ddfe5a59a6f41148b962c9578b5bf6f
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/AquaParallaxMaker/Shader_Material/SpriteNormalColor/Sprites-NormalColor.shader
+  uploadId: 651856

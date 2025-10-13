@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: acfc7088cfa64a64a90ff677dcecb068
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Prefabs/Construct/ScrollPanelNew_8.prefab
+  uploadId: 651856

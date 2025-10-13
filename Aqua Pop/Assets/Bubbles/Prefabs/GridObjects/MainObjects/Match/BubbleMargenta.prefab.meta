@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8fa7439da68b1c84a92322ff76ea8347
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Prefabs/GridObjects/MainObjects/Match/BubbleMargenta.prefab
+  uploadId: 651856

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f4a989dfa174d5240b3377c14aa2e59b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Prefabs/Boosters_shootbubble/Multicolor/MulticolorBoosterPack_3.asset
+  uploadId: 651856

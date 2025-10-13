@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 96bf66670e432d949ac60baa9492e6c9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Prefabs/Boosters_shootbubble/EyeBall/EyeBoosterPack_8.asset
+  uploadId: 651856

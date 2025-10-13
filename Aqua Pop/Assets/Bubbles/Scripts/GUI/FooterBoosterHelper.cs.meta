@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 3f0bc25245802da46b3d8a8eac1a45cc
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Scripts/GUI/FooterBoosterHelper.cs
+  uploadId: 651856

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f60b49b5dcd5e8c41b1add54f84e908c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Prefabs/GUI/SoundGUIController.prefab
+  uploadId: 651856

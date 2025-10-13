@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 20cf3a17c3d51764ea8f4d2e05a7a575
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/AquaParallaxMaker/Animations/Fish6/fish6_1.anim
+  uploadId: 651856

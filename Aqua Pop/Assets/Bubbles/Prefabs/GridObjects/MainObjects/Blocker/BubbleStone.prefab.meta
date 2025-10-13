@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: fc4249e7e5dd10e45952edd799747eb4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Prefabs/GridObjects/MainObjects/Blocker/BubbleStone.prefab
+  uploadId: 651856

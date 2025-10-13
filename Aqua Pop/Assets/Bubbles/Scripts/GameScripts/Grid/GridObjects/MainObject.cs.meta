@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 15142ece0e6972a4ca09f9290daeba6f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Scripts/GameScripts/Grid/GridObjects/MainObject.cs
+  uploadId: 651856

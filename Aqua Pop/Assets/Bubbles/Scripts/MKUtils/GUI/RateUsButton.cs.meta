@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: aab36a58dfdf6b1408f7858cdbf9f96c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Scripts/MKUtils/GUI/RateUsButton.cs
+  uploadId: 651856

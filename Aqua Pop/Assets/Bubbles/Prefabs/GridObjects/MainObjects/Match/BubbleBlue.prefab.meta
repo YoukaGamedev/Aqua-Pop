@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e15726d3a43c87949998cd5ba8ebbf40
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Prefabs/GridObjects/MainObjects/Match/BubbleBlue.prefab
+  uploadId: 651856

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: a839c1bc6f5e16745a4b6b0275b3cb75
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 400
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Scripts/GUI/PopUps/MissionWindowController.cs
+  uploadId: 651856

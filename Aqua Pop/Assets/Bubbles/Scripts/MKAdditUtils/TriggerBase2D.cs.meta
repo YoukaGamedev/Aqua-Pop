@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 1efb338e09b88d5498a8d108dcfeb1ce
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Scripts/MKAdditUtils/TriggerBase2D.cs
+  uploadId: 651856

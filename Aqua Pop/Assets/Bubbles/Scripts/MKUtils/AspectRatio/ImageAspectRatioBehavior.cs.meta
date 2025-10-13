@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 4a3e0880b5c5c1947bbc3f72fdd39a35
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Scripts/MKUtils/AspectRatio/ImageAspectRatioBehavior.cs
+  uploadId: 651856

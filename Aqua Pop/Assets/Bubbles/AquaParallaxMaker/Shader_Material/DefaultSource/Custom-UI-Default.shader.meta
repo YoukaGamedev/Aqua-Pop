@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 669487d90651b324cbdc3b57c25229b4
+timeCreated: 1485271937
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/AquaParallaxMaker/Shader_Material/DefaultSource/Custom-UI-Default.shader
+  uploadId: 651856

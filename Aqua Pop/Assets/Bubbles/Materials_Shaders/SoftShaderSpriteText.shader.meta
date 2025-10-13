@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: aaf8adbe0f35d2f469a4c46cd67dac72
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Materials_Shaders/SoftShaderSpriteText.shader
+  uploadId: 651856

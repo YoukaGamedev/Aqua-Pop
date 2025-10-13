@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c8466d7c8ece5a848987a820738138c5
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Prefabs/GUI/GUITargets/GuiRaiseAnchorTarget.prefab
+  uploadId: 651856

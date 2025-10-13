@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 2f7bfa45bd580ce4da836c59f703b34b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Scripts/GUI/StartMap/DailyRewardGUIController.cs
+  uploadId: 651856

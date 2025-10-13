@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 905b8bf7347efbb47aefa2e18f1f89c4
+timeCreated: 1515406874
+licenseType: Store
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Materials_Shaders/MaskedUIBlur.shader
+  uploadId: 651856

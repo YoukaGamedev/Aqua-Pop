@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 388f75d3f68b0944eada6ed4a42e0f9e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Prefabs/GridObjects/Overlays/Fish/FishTrackToLeft 1.prefab
+  uploadId: 651856

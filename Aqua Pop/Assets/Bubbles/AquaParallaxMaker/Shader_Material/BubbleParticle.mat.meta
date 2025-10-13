@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a02dc5f612e56574298dd07ff75934a3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/AquaParallaxMaker/Shader_Material/BubbleParticle.mat
+  uploadId: 651856

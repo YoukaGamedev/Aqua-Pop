@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a6d64fe8715a0fb4f886ff99a37b8a3c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Resources/LevelConstructSets/Mkey_LevelConstructSet 5.asset
+  uploadId: 651856

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 71a4aa36974f01c4d82350d4db8f4e13
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Prefabs/Anim/BreakWood.prefab
+  uploadId: 651856

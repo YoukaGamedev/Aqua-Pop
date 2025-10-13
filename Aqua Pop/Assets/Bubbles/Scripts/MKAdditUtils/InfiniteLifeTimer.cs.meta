@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: cff0fbc1a0ea7874983ff083f67a7256
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 215
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Scripts/MKAdditUtils/InfiniteLifeTimer.cs
+  uploadId: 651856

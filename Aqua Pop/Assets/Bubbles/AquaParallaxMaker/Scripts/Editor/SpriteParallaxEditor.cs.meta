@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 0b49af306154e404d92bb3bed6df94d4
+timeCreated: 1498139888
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/AquaParallaxMaker/Scripts/Editor/SpriteParallaxEditor.cs
+  uploadId: 651856

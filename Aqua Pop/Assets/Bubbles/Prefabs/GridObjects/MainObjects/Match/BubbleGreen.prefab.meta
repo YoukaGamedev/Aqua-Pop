@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9929224d51422c940bc0ae9161a15779
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Prefabs/GridObjects/MainObjects/Match/BubbleGreen.prefab
+  uploadId: 651856

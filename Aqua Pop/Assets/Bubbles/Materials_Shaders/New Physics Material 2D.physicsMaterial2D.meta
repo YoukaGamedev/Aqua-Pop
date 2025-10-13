@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6c9b63fe34485d04081debb4d9dae647
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 6200000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135537
+  packageName: MK - Aqua Pop Bubble Shooter Game
+  packageVersion: 3.1.0
+  assetPath: Assets/Bubbles/Materials_Shaders/New Physics Material 2D.physicsMaterial2D
+  uploadId: 651856
